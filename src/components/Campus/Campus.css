@@ -1,0 +1,41 @@
+.campus{
+    margin: 80px auto;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.gallery{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+
+}
+
+.gallery img{
+    width: 23%;
+    border-radius: 10px;
+    margin-bottom: 15px ;
+}
+.dark-btn{
+    color: white;
+    background-color: rgb(43, 43, 157);
+}
+
+
+/*     media query      */
+
+@media screen and (max-width:900px){
+
+    .gallery{
+        display: flex;
+        flex-wrap: wrap;
+    } 
+
+    .gallery img{
+        width: 48%;
+    }
+}
